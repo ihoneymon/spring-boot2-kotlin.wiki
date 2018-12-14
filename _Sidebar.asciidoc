@@ -1,3 +1,3 @@
 * link:https://github.com/ihoneymon/spring-boot2-kotlin/wiki/Kotlin[Kotlin]
 * link:https://github.com/ihoneymon/spring-boot2-kotlin/wiki/Gradle-Kotlin-DSL[Gradle Kotlin DSL]
-* link:[Spring Programming model by Kotlin]
+* link:https://github.com/ihoneymon/spring-boot2-kotlin/wiki/Spring-programing-model-by-Kotlin[Spring Programming model by Kotlin]
