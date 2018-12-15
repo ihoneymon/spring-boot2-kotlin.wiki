@@ -2,3 +2,27 @@
 ====
 스프링 프로그래밍 모델도 **자바**에서 **코틀린**으로 변경하면 영향을 받게된다. 자바로 작성한 코드를 코틀린으로 변경한 내용을 정리한다.
 ====
+
+`Hello, world!` 를 출력하는 간단한 API 컨트롤러 코드를 비교하면 다음과 같다.
+
+[source,java]
+----
+@RestController
+public class GreetingController {
+    @GetMapping("/greeting)
+    public String greeting(@RequestParam(defaultValue = "world", required = false) String name) {
+        return String.format("Hello, %s", name);
+    }
+}
+----
+
+[source,kotlin]
+----
+@RestController
+class GreetingController {
+    @GetMapping("/greeting")
+    fun greeting(@RequestParam(defaultValue = "world", required = false) name: String?) = "Hello, $name"
+}
+----
+
+간단한 코드라 큰 차이를 느끼지 못할 수도 있지만, 코드가 길어질수록 그 차이를 명확하게 볼 수 있게 된다.
