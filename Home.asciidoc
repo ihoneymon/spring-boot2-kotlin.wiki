@@ -7,4 +7,8 @@ Welcome to the spring-boot2-kotlin wiki!
 [NOTE]
 ====
 책을 쓸 수 있을까? ㅋㅋ 
+
+그레이들 코틀린 DSL 설명을 두툼하게 할 수 있으면 좋겠다는 생각을 하고 있다.
+
+그레이들 관련 서적이 좀 적다.
 ====
